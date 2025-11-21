@@ -1,0 +1,8 @@
+{
+  "info": { "name": "Scalable Webapp", "_postman_id": "scalable-webapp", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json" },
+  "item": [
+    { "name": "Register", "request": { "method": "POST", "header": [{"key":"Content-Type","value":"application/json"}], "body":{"mode":"raw","raw":"{ \"name\":\"Test\",\"email\":\"test@example.com\",\"password\":\"password\" }"}, "url": { "raw": "http://localhost:5000/api/auth/register", "host":["http://localhost:5000"], "path":["api","auth","register"] } } },
+    { "name": "Login", "request": { "method": "POST", "header": [{"key":"Content-Type","value":"application/json"}], "body":{"mode":"raw","raw":"{ \"email\":\"test@example.com\",\"password\":\"password\" }"}, "url": { "raw": "http://localhost:5000/api/auth/login", "host":["http://localhost:5000"], "path":["api","auth","login"] } } },
+    { "name": "Profile", "request": { "method": "GET", "header": [], "url": { "raw": "http://localhost:5000/api/profile", "host":["http://localhost:5000"], "path":["api","profile"] } } }
+  ]
+}

@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.glass-container {
+  background: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+}
+
+.glass-input {
+  background: transparent;
+  border-bottom: 2px solid #fff;
+  color: #fff;
+}
+
+.glass-input input:focus + label,
+.glass-input input:not(:placeholder-shown) + label {
+  top: -5px;
+}
+
+.glass-label {
+  position: absolute;
+  top: 50%;
+  left: 5px;
+  transform: translateY(-50%);
+  color: white;
+  transition: 0.3s;
+  pointer-events: none;
+}
+
+
+
